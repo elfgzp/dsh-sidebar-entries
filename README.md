@@ -28,7 +28,7 @@ Those belong to the Host. Earlier versions of this plugin tried to help there; e
 
 | Key | What it holds |
 | --- | --- |
-| `dsh.sidebar-entries.order.v1` | Plugin rail order |
+| `dse.sidebar.order.v2` | Plugin rail order |
 | `dsh.sidebar-entries.viewtab.v1` | Top view-tab order |
 
 ## Failure containment
@@ -48,6 +48,10 @@ or add it to the profile's composition:
     - id: dsh-sidebar-entries
       name: dsh-sidebar-entries
 ```
+
+## Sidebar regression tests
+
+Run `npm install`, then `npx playwright install chromium webkit`. Run `npm test` and `BROWSER=webkit npm test` to check saved order, pin ownership, folding, and dragging with wrapped and legacy panel buttons.
 
 ## Diagnostics
 
